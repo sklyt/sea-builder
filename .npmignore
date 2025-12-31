@@ -1,0 +1,9 @@
+# the same as .gitignore for this setup:
+*
+!dist/
+!dist/**
+!package.json
+!README.md
+!LICENSE
+!CHANGELOG.md
+!dist/**/*.d.ts
